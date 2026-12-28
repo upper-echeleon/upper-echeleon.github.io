@@ -92,28 +92,18 @@ h1 {
   background: var(--panel);
 }
 
-.headshot-placeholder {
-  display: grid;
+.headshot {
+  display: block;
   width: 100%;
+  height: auto;
   aspect-ratio: 1;
-  place-items: center;
+  object-fit: cover;
   border-radius: 6px;
-  background:
-    linear-gradient(135deg, rgba(14, 111, 92, 0.15), rgba(208, 138, 70, 0.18)),
-    #eef3ee;
-  color: var(--accent-dark);
-  font-size: 4.5rem;
-  font-weight: 800;
 }
 
 .profile-name {
   margin-bottom: 4px;
   font-weight: 800;
-}
-
-.profile-note {
-  margin-bottom: 0;
-  color: var(--muted);
 }
 
 .services,
