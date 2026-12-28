@@ -13,6 +13,7 @@ It is plain hand-written HTML and CSS: one page (`index.html`) and one styleshee
 - GitHub Pages publishes the root of `main` directly (legacy build, no Actions workflow). A merge to `main` is a deploy.
 - `CNAME` holds the custom domain `upperecheleon.com`. Don't remove or rename it, or the domain mapping breaks.
 - "Enforce HTTPS" is currently off in the Pages settings, so `upper-echeleon.github.io` redirects to `http://upperecheleon.com`.
+- Pages serves files with `Cache-Control: max-age=600`. When you change `styles.css`, bump the `?v=` query on its `<link>` in `index.html` in the same PR. Otherwise returning visitors get new HTML with stale CSS for up to 10 minutes, which breaks the layout.
 - Changes go through PRs (see the git history). DNS records were deliberately removed from the README, so don't add them back.
 
 ## Local preview
